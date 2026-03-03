@@ -1,0 +1,284 @@
+{
+  "projectType": "saas",
+  "projectName": "SubWallet",
+  "projectDescription": "Comprehensive non-custodial wallet for Polkadot, Ethereum, TON, Cardano & Bitcoin ecosystems",
+  "theme": "mint",
+  "primaryColor": "#004BFF",
+  "lightColor": "#26D4A5",
+  "darkColor": "#1A1A1A",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Getting Started",
+        "groups": [
+          {
+            "group": "Introduction",
+            "pages": ["introduction"]
+          },
+          {
+            "group": "Installation",
+            "pages": [
+              "getting-started/install-browser-extension",
+              "getting-started/install-mobile-app",
+              "getting-started/setup-master-password"
+            ]
+          },
+          {
+            "group": "Quick Start",
+            "pages": [
+              "getting-started/create-account",
+              "getting-started/import-account",
+              "getting-started/customize-settings"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "User Guide",
+        "groups": [
+          {
+            "group": "Account Management",
+            "pages": [
+              "user-guide/account-types",
+              "user-guide/create-account",
+              "user-guide/import-accounts",
+              "user-guide/derive-accounts",
+              "user-guide/export-backup",
+              "user-guide/watch-only-accounts"
+            ]
+          },
+          {
+            "group": "Account Security",
+            "pages": [
+              "user-guide/master-password",
+              "user-guide/lock-unlock",
+              "user-guide/biometric-auth",
+              "user-guide/phishing-detection"
+            ]
+          },
+          {
+            "group": "Cold Wallet Integration",
+            "pages": [
+              "user-guide/ledger-integration",
+              "user-guide/keystone-integration",
+              "user-guide/polkadot-vault"
+            ]
+          },
+          {
+            "group": "Asset Management",
+            "pages": [
+              "user-guide/view-balances",
+              "user-guide/customize-assets",
+              "user-guide/manage-tokens",
+              "user-guide/manage-nfts",
+              "user-guide/address-book"
+            ]
+          },
+          {
+            "group": "Transactions",
+            "pages": [
+              "user-guide/receive-assets",
+              "user-guide/transfer-tokens",
+              "user-guide/cross-chain-transfer",
+              "user-guide/transfer-nfts",
+              "user-guide/transaction-history"
+            ]
+          },
+          {
+            "group": "Trading & Swaps",
+            "pages": [
+              "user-guide/buy-crypto",
+              "user-guide/sell-crypto",
+              "user-guide/swap-tokens",
+              "user-guide/cross-chain-swap"
+            ]
+          },
+          {
+            "group": "Earning & Staking",
+            "pages": [
+              "user-guide/earning-overview",
+              "user-guide/nomination-pools",
+              "user-guide/direct-nomination",
+              "user-guide/collator-staking",
+              "user-guide/liquid-staking",
+              "user-guide/subnet-staking"
+            ]
+          },
+          {
+            "group": "DApp Integration",
+            "pages": [
+              "user-guide/connect-dapps",
+              "user-guide/walletconnect",
+              "user-guide/sign-transactions",
+              "user-guide/manage-connections"
+            ]
+          },
+          {
+            "group": "Network Management",
+            "pages": [
+              "user-guide/enable-disable-networks",
+              "user-guide/custom-networks",
+              "user-guide/customize-endpoints"
+            ]
+          },
+          {
+            "group": "Advanced Features",
+            "pages": [
+              "user-guide/governance-voting",
+              "user-guide/crowdloans",
+              "user-guide/mission-pools",
+              "user-guide/portfolio-statistics"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Browser Extension",
+        "groups": [
+          {
+            "group": "Setup",
+            "pages": [
+              "extension/installation",
+              "extension/getting-started"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "extension/account-management",
+              "extension/transactions",
+              "extension/staking",
+              "extension/dapp-integration"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Mobile App",
+        "groups": [
+          {
+            "group": "Setup",
+            "pages": [
+              "mobile/installation",
+              "mobile/getting-started"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "mobile/account-management",
+              "mobile/transactions",
+              "mobile/staking",
+              "mobile/dapp-browser"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Web Dashboard",
+        "groups": [
+          {
+            "group": "Setup",
+            "pages": [
+              "web-dashboard/getting-started",
+              "web-dashboard/connect-extension"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "web-dashboard/portfolio",
+              "web-dashboard/earning",
+              "web-dashboard/trading",
+              "web-dashboard/transactions"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Integration",
+        "groups": [
+          {
+            "group": "Developer Guide",
+            "pages": [
+              "integration/overview",
+              "integration/setup",
+              "integration/connect-wallet",
+              "integration/sign-transactions"
+            ]
+          },
+          {
+            "group": "Reference",
+            "pages": [
+              "integration/supported-networks",
+              "integration/dapp-examples"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Security",
+        "groups": [
+          {
+            "group": "Best Practices",
+            "pages": [
+              "security/overview",
+              "security/basic-safety",
+              "security/protect-from-scams"
+            ]
+          },
+          {
+            "group": "Privacy",
+            "pages": [
+              "security/privacy-policy",
+              "security/terms-of-use"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Resources",
+        "groups": [
+          {
+            "group": "Help",
+            "pages": [
+              "resources/faqs",
+              "resources/troubleshooting",
+              "resources/support"
+            ]
+          },
+          {
+            "group": "Updates",
+            "pages": [
+              "resources/changelog"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Multi-chain support for 200+ networks (Polkadot, Ethereum, TON, Cardano, Bitcoin)",
+    "Unified account management across multiple ecosystems",
+    "Cross-chain transfers and swaps with optimal routing",
+    "Multiple staking options (nomination pools, direct nomination, liquid staking)",
+    "Cold wallet integration (Ledger, Keystone, Polkadot Vault)",
+    "NFT management and transfer",
+    "DApp browser and WalletConnect support",
+    "Buy/sell crypto with fiat",
+    "Phishing detection and security features",
+    "Browser extension, mobile app, and web dashboard"
+  ],
+  "publicApiSurface": [
+    "window.injectedWeb3['subwallet-js'].enable()",
+    "extension.accounts.get()",
+    "extension.accounts.subscribe()",
+    "extension.signer.signPayload()",
+    "extension.signer.signRaw()",
+    "extension.metadata.get()",
+    "extension.metadata.provide()",
+    "WalletConnect integration",
+    "Browser extension API",
+    "Mobile app (iOS/Android)"
+  ]
+}
